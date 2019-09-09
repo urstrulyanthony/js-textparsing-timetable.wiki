@@ -2,4 +2,4 @@
 
 This is a javascript textparsing application used to generate the timetable image from the text given
 
-This is an application of my javascript knowledge
+*applicable only for my university students.
